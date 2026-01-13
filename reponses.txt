@@ -1,0 +1,7 @@
+1. terraform plan permetde visualiser les différents modules mis en place par terraform et apply permet de les jouer
+2. avoir une meilleure structure du projet terraform pour se retrouver dans le texte
+    a. le main contient toute la structure du module, variable les différentes var, output renvoie une info
+3.  variable terraform réutilisable partout dans le projet, variable locale seulement pour le module
+4. les {} définissent un bloc terraform, les [] une liste
+5. B elle détruit toutes les ressources
+6. Pour savoir quelles ressources vont être crées ou modifiés
